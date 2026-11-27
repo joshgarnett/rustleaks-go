@@ -1,0 +1,2548 @@
+{
+  "components": [
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/adler2-2.0.1/LICENSE-0BSD",
+          "origin": {
+            "archive_sha256": "320119579fcad9c21884f5c4861d16174d0e06250625266f50fe6898340abefa",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-0BSD",
+          "sha256": "861399f8c21c042b110517e76dc6b63a2b334276c8cf17412fc3c8908ca8dc17"
+        },
+        {
+          "archive_path": "licenses/packages/adler2-2.0.1/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "320119579fcad9c21884f5c4861d16174d0e06250625266f50fe6898340abefa",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "8ada45cd9f843acf64e4722ae262c622a2b3b3007c7310ef36ac1061a30f6adb"
+        },
+        {
+          "archive_path": "licenses/packages/adler2-2.0.1/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "320119579fcad9c21884f5c4861d16174d0e06250625266f50fe6898340abefa",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "id": "pkg:cargo/adler2@2.0.1",
+      "license_expression": "0BSD OR MIT OR Apache-2.0",
+      "license_file": null,
+      "name": "adler2",
+      "source": {
+        "archive_sha256": "320119579fcad9c21884f5c4861d16174d0e06250625266f50fe6898340abefa",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "2.0.1"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/aho-corasick-1.1.5/COPYING",
+          "origin": {
+            "archive_sha256": "c982642fa9e8606056828ee9a8505737230110bb1099153c79efe865c59d12ba",
+            "kind": "registry-archive"
+          },
+          "original_path": "COPYING",
+          "sha256": "01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f"
+        },
+        {
+          "archive_path": "licenses/packages/aho-corasick-1.1.5/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "c982642fa9e8606056828ee9a8505737230110bb1099153c79efe865c59d12ba",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f"
+        },
+        {
+          "archive_path": "licenses/packages/aho-corasick-1.1.5/UNLICENSE",
+          "origin": {
+            "archive_sha256": "c982642fa9e8606056828ee9a8505737230110bb1099153c79efe865c59d12ba",
+            "kind": "registry-archive"
+          },
+          "original_path": "UNLICENSE",
+          "sha256": "7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c"
+        }
+      ],
+      "id": "pkg:cargo/aho-corasick@1.1.5",
+      "license_expression": "Unlicense OR MIT",
+      "license_file": null,
+      "name": "aho-corasick",
+      "source": {
+        "archive_sha256": "c982642fa9e8606056828ee9a8505737230110bb1099153c79efe865c59d12ba",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "1.1.5"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/alloc-no-stdlib-3.0.0/LICENSE",
+          "origin": {
+            "archive_sha256": "c2fb6cfd47bf496ff64095c20eaba0c201404ee38714d4142fcfa1dc334fcc7a",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE",
+          "sha256": "c0c56f26d9c051cac4d200c34c84e7ae9aaa853e01a982a1df08b09931e518ae"
+        }
+      ],
+      "id": "pkg:cargo/alloc-no-stdlib@3.0.0",
+      "license_expression": "BSD-3-Clause",
+      "license_file": null,
+      "name": "alloc-no-stdlib",
+      "source": {
+        "archive_sha256": "c2fb6cfd47bf496ff64095c20eaba0c201404ee38714d4142fcfa1dc334fcc7a",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "3.0.0"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/alloc-stdlib-0.3.0/LICENSE",
+          "origin": {
+            "archive_sha256": "0b5c1865780388bfa186411ab5f247819487fc4864c6e9c3106611fa347586e1",
+            "kind": "source-supplement",
+            "repository": "https://github.com/dropbox/rust-alloc-no-stdlib",
+            "revision": "0a81fd6928ea3b33c8cd484aa4575d50ffb98012",
+            "url": "https://raw.githubusercontent.com/dropbox/rust-alloc-no-stdlib/0a81fd6928ea3b33c8cd484aa4575d50ffb98012/LICENSE",
+            "vcs_path": "alloc-stdlib"
+          },
+          "original_path": "LICENSE",
+          "sha256": "c0c56f26d9c051cac4d200c34c84e7ae9aaa853e01a982a1df08b09931e518ae"
+        }
+      ],
+      "id": "pkg:cargo/alloc-stdlib@0.3.0",
+      "license_expression": "BSD-3-Clause",
+      "license_file": null,
+      "name": "alloc-stdlib",
+      "source": {
+        "archive_sha256": "0b5c1865780388bfa186411ab5f247819487fc4864c6e9c3106611fa347586e1",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "0.3.0"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/base64-0.23.1/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "ac07cdecf99051d9a5238b80f35af32cdeba5b336e55d957b318b50137e18da5",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "archive_path": "licenses/packages/base64-0.23.1/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "ac07cdecf99051d9a5238b80f35af32cdeba5b336e55d957b318b50137e18da5",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "ab499c75a0f0da8e0fe83bf9ba3a27e5c39705310f07107c6c66b69958d2401c"
+        }
+      ],
+      "id": "pkg:cargo/base64@0.23.1",
+      "license_expression": "MIT OR Apache-2.0",
+      "license_file": null,
+      "name": "base64",
+      "source": {
+        "archive_sha256": "ac07cdecf99051d9a5238b80f35af32cdeba5b336e55d957b318b50137e18da5",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "0.23.1"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/block-buffer-0.12.1/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "d2f6c7dbe95a6ed67ad9f18e57daf93a2f034c524b99fd2b76d18fdfeb6660aa",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "archive_path": "licenses/packages/block-buffer-0.12.1/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "d2f6c7dbe95a6ed67ad9f18e57daf93a2f034c524b99fd2b76d18fdfeb6660aa",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "98181e7249d0c01737645ec982499ce99a0f07eb8f7d625b8840d799d10dbc01"
+        }
+      ],
+      "id": "pkg:cargo/block-buffer@0.12.1",
+      "license_expression": "MIT OR Apache-2.0",
+      "license_file": null,
+      "name": "block-buffer",
+      "source": {
+        "archive_sha256": "d2f6c7dbe95a6ed67ad9f18e57daf93a2f034c524b99fd2b76d18fdfeb6660aa",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "0.12.1"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/brotli-decompressor-6.3.2/LICENSE",
+          "origin": {
+            "archive_sha256": "cc031cd87c6529082b0b65c604e86af0ed7744841b17ccfe60b1e31fa606179e",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE",
+          "sha256": "c0c56f26d9c051cac4d200c34c84e7ae9aaa853e01a982a1df08b09931e518ae"
+        }
+      ],
+      "id": "pkg:cargo/brotli-decompressor@6.3.2",
+      "license_expression": "BSD-3-Clause/MIT",
+      "license_file": null,
+      "name": "brotli-decompressor",
+      "source": {
+        "archive_sha256": "cc031cd87c6529082b0b65c604e86af0ed7744841b17ccfe60b1e31fa606179e",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "6.3.2"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/cfg-if-1.0.5/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "archive_path": "licenses/packages/cfg-if-1.0.5/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+        }
+      ],
+      "id": "pkg:cargo/cfg-if@1.0.5",
+      "license_expression": "MIT OR Apache-2.0",
+      "license_file": null,
+      "name": "cfg-if",
+      "source": {
+        "archive_sha256": "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "1.0.5"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/compcol-0.8.0/LICENSE",
+          "origin": {
+            "archive_sha256": "f4be160df80e77bdf4902bb026c6a0f6c700ec7793379c26305d45e293e17b8c",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE",
+          "sha256": "a7009ce74b33a2afcf9ab38007bf3c8f5020d9b816dc5fc7296bf17e6d7dc796"
+        }
+      ],
+      "id": "pkg:cargo/compcol@0.8.0",
+      "license_expression": "MIT",
+      "license_file": null,
+      "name": "compcol",
+      "source": {
+        "archive_sha256": "f4be160df80e77bdf4902bb026c6a0f6c700ec7793379c26305d45e293e17b8c",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "0.8.0"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/const-oid-0.10.2/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "a6ef517f0926dd24a1582492c791b6a4818a4d94e789a334894aa15b0d12f55c",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "archive_path": "licenses/packages/const-oid-0.10.2/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "a6ef517f0926dd24a1582492c791b6a4818a4d94e789a334894aa15b0d12f55c",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "73b9dc2e79c7308998dd30296e073aefaefb944a68fb89aa412c23c0edcabcaa"
+        }
+      ],
+      "id": "pkg:cargo/const-oid@0.10.2",
+      "license_expression": "Apache-2.0 OR MIT",
+      "license_file": null,
+      "name": "const-oid",
+      "source": {
+        "archive_sha256": "a6ef517f0926dd24a1582492c791b6a4818a4d94e789a334894aa15b0d12f55c",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "0.10.2"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/cpufeatures-0.3.1/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "5ca28b0ae3115b884660db4118d803791fd6756b6e88f39c0f3f7859060d7566",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "archive_path": "licenses/packages/cpufeatures-0.3.1/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "5ca28b0ae3115b884660db4118d803791fd6756b6e88f39c0f3f7859060d7566",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "73b9dc2e79c7308998dd30296e073aefaefb944a68fb89aa412c23c0edcabcaa"
+        }
+      ],
+      "id": "pkg:cargo/cpufeatures@0.3.1",
+      "license_expression": "MIT OR Apache-2.0",
+      "license_file": null,
+      "name": "cpufeatures",
+      "source": {
+        "archive_sha256": "5ca28b0ae3115b884660db4118d803791fd6756b6e88f39c0f3f7859060d7566",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "0.3.1"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/crypto-common-0.2.2/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "ce6e4c961d6cd6c9a86db418387425e8bdeaf05b3c8bc1411e6dca4c252f1453",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "archive_path": "licenses/packages/crypto-common-0.2.2/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "ce6e4c961d6cd6c9a86db418387425e8bdeaf05b3c8bc1411e6dca4c252f1453",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "d2e7ec5355c96eeade56b09187ceb48a6a30299da3ce7531a66d3d11405ab963"
+        }
+      ],
+      "id": "pkg:cargo/crypto-common@0.2.2",
+      "license_expression": "MIT OR Apache-2.0",
+      "license_file": null,
+      "name": "crypto-common",
+      "source": {
+        "archive_sha256": "ce6e4c961d6cd6c9a86db418387425e8bdeaf05b3c8bc1411e6dca4c252f1453",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "0.2.2"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/digest-0.11.3/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "f1dd6dbb5841937940781866fa1281a1ff7bd3bf827091440879f9994983d5c2",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "archive_path": "licenses/packages/digest-0.11.3/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "f1dd6dbb5841937940781866fa1281a1ff7bd3bf827091440879f9994983d5c2",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "af59cea35d7f5e2777a713b8d155d65efa2c339eb43f3c14e868c6ac8506edad"
+        }
+      ],
+      "id": "pkg:cargo/digest@0.11.3",
+      "license_expression": "MIT OR Apache-2.0",
+      "license_file": null,
+      "name": "digest",
+      "source": {
+        "archive_sha256": "f1dd6dbb5841937940781866fa1281a1ff7bd3bf827091440879f9994983d5c2",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "0.11.3"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/hybrid-array-0.4.15/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "27f864f10dfb56725ce5ce5472bc52252c8f93a4ab86327122cebf62c5f59a17",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "archive_path": "licenses/packages/hybrid-array-0.4.15/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "27f864f10dfb56725ce5ce5472bc52252c8f93a4ab86327122cebf62c5f59a17",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "70c9d40f1f9545c3f133b8a67206e89da850f6468eed072281bb3701514114a9"
+        }
+      ],
+      "id": "pkg:cargo/hybrid-array@0.4.15",
+      "license_expression": "MIT OR Apache-2.0",
+      "license_file": null,
+      "name": "hybrid-array",
+      "source": {
+        "archive_sha256": "27f864f10dfb56725ce5ce5472bc52252c8f93a4ab86327122cebf62c5f59a17",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "0.4.15"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/itoa-1.0.18/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "8f42a60cbdf9a97f5d2305f08a87dc4e09308d1276d28c869c684d7777685682",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "archive_path": "licenses/packages/itoa-1.0.18/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "8f42a60cbdf9a97f5d2305f08a87dc4e09308d1276d28c869c684d7777685682",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "id": "pkg:cargo/itoa@1.0.18",
+      "license_expression": "MIT OR Apache-2.0",
+      "license_file": null,
+      "name": "itoa",
+      "source": {
+        "archive_sha256": "8f42a60cbdf9a97f5d2305f08a87dc4e09308d1276d28c869c684d7777685682",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "1.0.18"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/lz4_flex-0.14.2/LICENSE",
+          "origin": {
+            "archive_sha256": "f56455fff36934a9500d69062aec1c77037179b6f0669e4d5d6b72b84722d6a3",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE",
+          "sha256": "0982c33390159842ecce8e9d6ce2e5e39961fe0e0ffbb2eec39c9ba46db6db10"
+        }
+      ],
+      "id": "pkg:cargo/lz4_flex@0.14.2",
+      "license_expression": "MIT",
+      "license_file": null,
+      "name": "lz4_flex",
+      "source": {
+        "archive_sha256": "f56455fff36934a9500d69062aec1c77037179b6f0669e4d5d6b72b84722d6a3",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "0.14.2"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/lzma-rust2-0.25.0/LICENSE",
+          "origin": {
+            "archive_sha256": "ef1d73c59a56771343712b22ea5615092c612c16ba291c0979e3105dfeec4890",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE",
+          "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1"
+        }
+      ],
+      "id": "pkg:cargo/lzma-rust2@0.25.0",
+      "license_expression": "Apache-2.0",
+      "license_file": null,
+      "name": "lzma-rust2",
+      "source": {
+        "archive_sha256": "ef1d73c59a56771343712b22ea5615092c612c16ba291c0979e3105dfeec4890",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "0.25.0"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/memchr-2.8.3/COPYING",
+          "origin": {
+            "archive_sha256": "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98",
+            "kind": "registry-archive"
+          },
+          "original_path": "COPYING",
+          "sha256": "01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f"
+        },
+        {
+          "archive_path": "licenses/packages/memchr-2.8.3/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f"
+        },
+        {
+          "archive_path": "licenses/packages/memchr-2.8.3/UNLICENSE",
+          "origin": {
+            "archive_sha256": "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98",
+            "kind": "registry-archive"
+          },
+          "original_path": "UNLICENSE",
+          "sha256": "7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c"
+        }
+      ],
+      "id": "pkg:cargo/memchr@2.8.3",
+      "license_expression": "Unlicense OR MIT",
+      "license_file": null,
+      "name": "memchr",
+      "source": {
+        "archive_sha256": "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "2.8.3"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/miniz_oxide-0.9.1/LICENSE",
+          "origin": {
+            "archive_sha256": "b63fbc4a50860e98e7b2aa7804ded1db5cbc3aff9193adaff57a6931bf7c4b4c",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE",
+          "sha256": "4108245a1f2df9d4e94df8abed5b4ba0759bb2f9b40a6b939f1be141077ae50b"
+        },
+        {
+          "archive_path": "licenses/packages/miniz_oxide-0.9.1/LICENSE-APACHE.md",
+          "origin": {
+            "archive_sha256": "b63fbc4a50860e98e7b2aa7804ded1db5cbc3aff9193adaff57a6931bf7c4b4c",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE.md",
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        },
+        {
+          "archive_path": "licenses/packages/miniz_oxide-0.9.1/LICENSE-MIT.md",
+          "origin": {
+            "archive_sha256": "b63fbc4a50860e98e7b2aa7804ded1db5cbc3aff9193adaff57a6931bf7c4b4c",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT.md",
+          "sha256": "799e9ca9d179295ef372f25d3769cdda7d25bb2668add6a6a1e22d1e4c678b8d"
+        },
+        {
+          "archive_path": "licenses/packages/miniz_oxide-0.9.1/LICENSE-ZLIB.md",
+          "origin": {
+            "archive_sha256": "b63fbc4a50860e98e7b2aa7804ded1db5cbc3aff9193adaff57a6931bf7c4b4c",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-ZLIB.md",
+          "sha256": "0a54e647fe54104658b5e563c04c6f9edf251710e47bce692e0bd990a4ddaa39"
+        }
+      ],
+      "id": "pkg:cargo/miniz_oxide@0.9.1",
+      "license_expression": "MIT OR Zlib OR Apache-2.0",
+      "license_file": null,
+      "name": "miniz_oxide",
+      "source": {
+        "archive_sha256": "b63fbc4a50860e98e7b2aa7804ded1db5cbc3aff9193adaff57a6931bf7c4b4c",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "0.9.1"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/proc-macro2-1.0.107/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "985e7ec9bb745e6ce6535b544d84d6cd6f7ad8bd711c398938ae983b91a766d9",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "archive_path": "licenses/packages/proc-macro2-1.0.107/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "985e7ec9bb745e6ce6535b544d84d6cd6f7ad8bd711c398938ae983b91a766d9",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "id": "pkg:cargo/proc-macro2@1.0.107",
+      "license_expression": "MIT OR Apache-2.0",
+      "license_file": null,
+      "name": "proc-macro2",
+      "source": {
+        "archive_sha256": "985e7ec9bb745e6ce6535b544d84d6cd6f7ad8bd711c398938ae983b91a766d9",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "1.0.107"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/quote-1.0.47/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "1fbf4db142a473a8d80c26bbf18454ed458bf8d26c8219c331daecfdbd079001",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "archive_path": "licenses/packages/quote-1.0.47/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "1fbf4db142a473a8d80c26bbf18454ed458bf8d26c8219c331daecfdbd079001",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "id": "pkg:cargo/quote@1.0.47",
+      "license_expression": "MIT OR Apache-2.0",
+      "license_file": null,
+      "name": "quote",
+      "source": {
+        "archive_sha256": "1fbf4db142a473a8d80c26bbf18454ed458bf8d26c8219c331daecfdbd079001",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "1.0.47"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/rawzip-0.5.2/LICENSE.txt",
+          "origin": {
+            "archive_sha256": "ac9999039f74cd73c03158cddfe4362991703c74efe5ce5c8073026f80a5e48c",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE.txt",
+          "sha256": "2af4d13698993a15849a869b4c2ed4954cf251768ad145f371774adb96697e0c"
+        }
+      ],
+      "id": "pkg:cargo/rawzip@0.5.2",
+      "license_expression": "MIT",
+      "license_file": null,
+      "name": "rawzip",
+      "source": {
+        "archive_sha256": "ac9999039f74cd73c03158cddfe4362991703c74efe5ce5c8073026f80a5e48c",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "0.5.2"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/regex-automata-0.4.19/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "41d60ef07df457506a0a1a2073112eb4aae5733dbd2813c3da77d1b0fd441158",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "archive_path": "licenses/packages/regex-automata-0.4.19/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "41d60ef07df457506a0a1a2073112eb4aae5733dbd2813c3da77d1b0fd441158",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb"
+        }
+      ],
+      "id": "pkg:cargo/regex-automata@0.4.19",
+      "license_expression": "MIT OR Apache-2.0",
+      "license_file": null,
+      "name": "regex-automata",
+      "source": {
+        "archive_sha256": "41d60ef07df457506a0a1a2073112eb4aae5733dbd2813c3da77d1b0fd441158",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "0.4.19"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/regex-syntax-0.8.12/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "d902046e6a28a1e4c3cab97258a0ce11e994903f01c2d97a9447a0b3df85f4f6",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "archive_path": "licenses/packages/regex-syntax-0.8.12/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "d902046e6a28a1e4c3cab97258a0ce11e994903f01c2d97a9447a0b3df85f4f6",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb"
+        },
+        {
+          "archive_path": "licenses/packages/regex-syntax-0.8.12/src/unicode_tables/LICENSE-UNICODE",
+          "origin": {
+            "archive_sha256": "d902046e6a28a1e4c3cab97258a0ce11e994903f01c2d97a9447a0b3df85f4f6",
+            "kind": "registry-archive"
+          },
+          "original_path": "src/unicode_tables/LICENSE-UNICODE",
+          "sha256": "74db5baf44a41b1000312c673544b3374e4198af5605c7f9080a402cec42cfa3"
+        }
+      ],
+      "id": "pkg:cargo/regex-syntax@0.8.12",
+      "license_expression": "MIT OR Apache-2.0",
+      "license_file": null,
+      "name": "regex-syntax",
+      "source": {
+        "archive_sha256": "d902046e6a28a1e4c3cab97258a0ce11e994903f01c2d97a9447a0b3df85f4f6",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "0.8.12"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/rustleaks-bzip2-0.1.2-rustleaks.1/crates/rustleaks-bzip2/LICENSE-APACHE",
+          "origin": {
+            "kind": "workspace",
+            "path": "crates/rustleaks-bzip2/LICENSE-APACHE"
+          },
+          "original_path": "crates/rustleaks-bzip2/LICENSE-APACHE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        {
+          "archive_path": "licenses/packages/rustleaks-bzip2-0.1.2-rustleaks.1/crates/rustleaks-bzip2/LICENSE-MIT",
+          "origin": {
+            "kind": "workspace",
+            "path": "crates/rustleaks-bzip2/LICENSE-MIT"
+          },
+          "original_path": "crates/rustleaks-bzip2/LICENSE-MIT",
+          "sha256": "a45da9aad6e4c77faac5b8be230daf2e2cab653b66e95b0f21e353116fed2da9"
+        }
+      ],
+      "id": "pkg:cargo/rustleaks-bzip2@0.1.2-rustleaks.1",
+      "license_expression": "MIT OR Apache-2.0",
+      "license_file": null,
+      "name": "rustleaks-bzip2",
+      "source": {
+        "kind": "workspace",
+        "manifest": "crates/rustleaks-bzip2/Cargo.toml"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "0.1.2-rustleaks.1"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/rustleaks-cli-0.3.0-alpha.1/LICENSE",
+          "origin": {
+            "kind": "workspace",
+            "path": "LICENSE"
+          },
+          "original_path": "LICENSE",
+          "sha256": "2b5010fc2eb2c6fce349552b161bc4e57c140aeb668c3f297c0185ce5c04ae21"
+        }
+      ],
+      "id": "pkg:cargo/rustleaks-cli@0.3.0-alpha.1",
+      "license_expression": "MIT",
+      "license_file": null,
+      "name": "rustleaks-cli",
+      "source": {
+        "kind": "workspace",
+        "manifest": "crates/rustleaks-cli/Cargo.toml"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "0.3.0-alpha.1"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/rustleaks-core-0.3.0-alpha.1/crates/rustleaks-core/LICENSE",
+          "origin": {
+            "kind": "workspace",
+            "path": "crates/rustleaks-core/LICENSE"
+          },
+          "original_path": "crates/rustleaks-core/LICENSE",
+          "sha256": "2b5010fc2eb2c6fce349552b161bc4e57c140aeb668c3f297c0185ce5c04ae21"
+        },
+        {
+          "archive_path": "licenses/packages/rustleaks-core-0.3.0-alpha.1/crates/rustleaks-core/NOTICE",
+          "origin": {
+            "kind": "workspace",
+            "path": "crates/rustleaks-core/NOTICE"
+          },
+          "original_path": "crates/rustleaks-core/NOTICE",
+          "sha256": "b21f8ab0dbda74c26f488d217b744da0029ae774a81d6094fcdfa9178bc0e2b1"
+        },
+        {
+          "archive_path": "licenses/packages/rustleaks-core-0.3.0-alpha.1/crates/rustleaks-core/data/LICENSE.tiktoken",
+          "origin": {
+            "kind": "workspace",
+            "path": "crates/rustleaks-core/data/LICENSE.tiktoken"
+          },
+          "original_path": "crates/rustleaks-core/data/LICENSE.tiktoken",
+          "sha256": "418cb499b436128d653d79941333a5437b7be2ea9213dcc2f04d15d5d2c51d86"
+        },
+        {
+          "archive_path": "licenses/packages/rustleaks-core-0.3.0-alpha.1/crates/rustleaks-core/data/LICENSE.tiktoken-rs",
+          "origin": {
+            "kind": "workspace",
+            "path": "crates/rustleaks-core/data/LICENSE.tiktoken-rs"
+          },
+          "original_path": "crates/rustleaks-core/data/LICENSE.tiktoken-rs",
+          "sha256": "f7c6ddf9d84fd7b8ad5917e4074d4c05e4c1dfb752a28a0058f06bd0f5e2edcc"
+        },
+        {
+          "archive_path": "licenses/packages/rustleaks-core-0.3.0-alpha.1/crates/rustleaks-core/default/LICENSE.betterleaks",
+          "origin": {
+            "kind": "workspace",
+            "path": "crates/rustleaks-core/default/LICENSE.betterleaks"
+          },
+          "original_path": "crates/rustleaks-core/default/LICENSE.betterleaks",
+          "sha256": "caea114592a8f8e5e05a116d63a99e0ccd79a3ff74f4ddf270bcf4c929eb021e"
+        },
+        {
+          "archive_path": "licenses/packages/rustleaks-core-0.3.0-alpha.1/crates/rustleaks-core/default/LICENSE.kingfisher",
+          "origin": {
+            "kind": "workspace",
+            "path": "crates/rustleaks-core/default/LICENSE.kingfisher"
+          },
+          "original_path": "crates/rustleaks-core/default/LICENSE.kingfisher",
+          "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1"
+        },
+        {
+          "archive_path": "licenses/packages/rustleaks-core-0.3.0-alpha.1/crates/rustleaks-core/default/LICENSE.veles",
+          "origin": {
+            "kind": "workspace",
+            "path": "crates/rustleaks-core/default/LICENSE.veles"
+          },
+          "original_path": "crates/rustleaks-core/default/LICENSE.veles",
+          "sha256": "8d51837cfc3877f9847cc13afd6274bf5df00399f65dbf3eed2ca2ea070582ce"
+        },
+        {
+          "archive_path": "licenses/packages/rustleaks-core-0.3.0-alpha.1/crates/rustleaks-core/default/NOTICE",
+          "origin": {
+            "kind": "workspace",
+            "path": "crates/rustleaks-core/default/NOTICE"
+          },
+          "original_path": "crates/rustleaks-core/default/NOTICE",
+          "sha256": "d81140aa6d1666ef9c03bf38cc983d16ade32bd634caed46524f6997c6c7b1f2"
+        }
+      ],
+      "id": "pkg:cargo/rustleaks-core@0.3.0-alpha.1",
+      "license_expression": "MIT AND BSD-3-Clause AND Apache-2.0",
+      "license_file": null,
+      "name": "rustleaks-core",
+      "source": {
+        "kind": "workspace",
+        "manifest": "crates/rustleaks-core/Cargo.toml"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "0.3.0-alpha.1"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/rustleaks-rar-codec-0.9.3-rustleaks.1/crates/rustleaks-rar-codec/COPYING",
+          "origin": {
+            "kind": "workspace",
+            "path": "crates/rustleaks-rar-codec/COPYING"
+          },
+          "original_path": "crates/rustleaks-rar-codec/COPYING",
+          "sha256": "e0db3404ecb210e185232f58c0f528bd403fe0e439ce869ffda80351cc561122"
+        }
+      ],
+      "id": "pkg:cargo/rustleaks-rar-codec@0.9.3-rustleaks.1",
+      "license_expression": null,
+      "license_file": "COPYING",
+      "name": "rustleaks-rar-codec",
+      "source": {
+        "kind": "workspace",
+        "manifest": "crates/rustleaks-rar-codec/Cargo.toml"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "0.9.3-rustleaks.1"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/rustleaks-report-0.3.0-alpha.1/LICENSE",
+          "origin": {
+            "kind": "workspace",
+            "path": "LICENSE"
+          },
+          "original_path": "LICENSE",
+          "sha256": "2b5010fc2eb2c6fce349552b161bc4e57c140aeb668c3f297c0185ce5c04ae21"
+        }
+      ],
+      "id": "pkg:cargo/rustleaks-report@0.3.0-alpha.1",
+      "license_expression": "MIT",
+      "license_file": null,
+      "name": "rustleaks-report",
+      "source": {
+        "kind": "workspace",
+        "manifest": "crates/rustleaks-report/Cargo.toml"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "0.3.0-alpha.1"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/rustleaks-sevenz-0.20.2-rustleaks.1/crates/rustleaks-sevenz/LICENSE",
+          "origin": {
+            "kind": "workspace",
+            "path": "crates/rustleaks-sevenz/LICENSE"
+          },
+          "original_path": "crates/rustleaks-sevenz/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "id": "pkg:cargo/rustleaks-sevenz@0.20.2-rustleaks.1",
+      "license_expression": "Apache-2.0",
+      "license_file": null,
+      "name": "rustleaks-sevenz",
+      "source": {
+        "kind": "workspace",
+        "manifest": "crates/rustleaks-sevenz/Cargo.toml"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "0.20.2-rustleaks.1"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/rustleaks-sources-0.3.0-alpha.1/LICENSE",
+          "origin": {
+            "kind": "workspace",
+            "path": "LICENSE"
+          },
+          "original_path": "LICENSE",
+          "sha256": "2b5010fc2eb2c6fce349552b161bc4e57c140aeb668c3f297c0185ce5c04ae21"
+        }
+      ],
+      "id": "pkg:cargo/rustleaks-sources@0.3.0-alpha.1",
+      "license_expression": "MIT",
+      "license_file": null,
+      "name": "rustleaks-sources",
+      "source": {
+        "kind": "workspace",
+        "manifest": "crates/rustleaks-sources/Cargo.toml"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "0.3.0-alpha.1"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/semver-1.0.28/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "8a7852d02fc848982e0c167ef163aaff9cd91dc640ba85e263cb1ce46fae51cd",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "archive_path": "licenses/packages/semver-1.0.28/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "8a7852d02fc848982e0c167ef163aaff9cd91dc640ba85e263cb1ce46fae51cd",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "id": "pkg:cargo/semver@1.0.28",
+      "license_expression": "MIT OR Apache-2.0",
+      "license_file": null,
+      "name": "semver",
+      "source": {
+        "archive_sha256": "8a7852d02fc848982e0c167ef163aaff9cd91dc640ba85e263cb1ce46fae51cd",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "1.0.28"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/serde-1.0.229/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "archive_path": "licenses/packages/serde-1.0.229/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "id": "pkg:cargo/serde@1.0.229",
+      "license_expression": "MIT OR Apache-2.0",
+      "license_file": null,
+      "name": "serde",
+      "source": {
+        "archive_sha256": "4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "1.0.229"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/serde_core-1.0.229/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "67dca2c9c51e58a4791a4b1ed58308b39c64224d349a935ab5039aa360942a48",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "archive_path": "licenses/packages/serde_core-1.0.229/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "67dca2c9c51e58a4791a4b1ed58308b39c64224d349a935ab5039aa360942a48",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "id": "pkg:cargo/serde_core@1.0.229",
+      "license_expression": "MIT OR Apache-2.0",
+      "license_file": null,
+      "name": "serde_core",
+      "source": {
+        "archive_sha256": "67dca2c9c51e58a4791a4b1ed58308b39c64224d349a935ab5039aa360942a48",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "1.0.229"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/serde_derive-1.0.229/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "archive_path": "licenses/packages/serde_derive-1.0.229/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "id": "pkg:cargo/serde_derive@1.0.229",
+      "license_expression": "MIT OR Apache-2.0",
+      "license_file": null,
+      "name": "serde_derive",
+      "source": {
+        "archive_sha256": "e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "1.0.229"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/serde_json-1.0.154/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "archive_path": "licenses/packages/serde_json-1.0.154/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "id": "pkg:cargo/serde_json@1.0.154",
+      "license_expression": "MIT OR Apache-2.0",
+      "license_file": null,
+      "name": "serde_json",
+      "source": {
+        "archive_sha256": "e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "1.0.154"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/serde_spanned-1.1.3/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "9c187e0a369471c550af028cba56d4f4fa2a489ad28151ae95a4d340a2a8b782",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "249fdb6694467dd615b259f7ddde07be3f8ae5a72cecebb0e24f6629af4215fe"
+        },
+        {
+          "archive_path": "licenses/packages/serde_spanned-1.1.3/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "9c187e0a369471c550af028cba56d4f4fa2a489ad28151ae95a4d340a2a8b782",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6"
+        }
+      ],
+      "id": "pkg:cargo/serde_spanned@1.1.3",
+      "license_expression": "MIT OR Apache-2.0",
+      "license_file": null,
+      "name": "serde_spanned",
+      "source": {
+        "archive_sha256": "9c187e0a369471c550af028cba56d4f4fa2a489ad28151ae95a4d340a2a8b782",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "1.1.3"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/sha2-0.11.1/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "47d7069beb7d6ac7b9acd1039986e73443f24234f41074da099d6f994ac9ad19",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5"
+        },
+        {
+          "archive_path": "licenses/packages/sha2-0.11.1/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "47d7069beb7d6ac7b9acd1039986e73443f24234f41074da099d6f994ac9ad19",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "831e0f43ad0bf014c1c4fec5767aae470434c1d66d6e671be2d823e729063e25"
+        }
+      ],
+      "id": "pkg:cargo/sha2@0.11.1",
+      "license_expression": "MIT OR Apache-2.0",
+      "license_file": null,
+      "name": "sha2",
+      "source": {
+        "archive_sha256": "47d7069beb7d6ac7b9acd1039986e73443f24234f41074da099d6f994ac9ad19",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "0.11.1"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/simd-adler32-0.3.10/LICENSE.md",
+          "origin": {
+            "archive_sha256": "3a219298ac11a56ea9a6d2120044824d6f01aeb034955e7af7bc16858527deea",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE.md",
+          "sha256": "42a35170233e83e18856792e748de4c1ce4a63b2afce9a370c89ef3fe23f9f2d"
+        }
+      ],
+      "id": "pkg:cargo/simd-adler32@0.3.10",
+      "license_expression": "MIT",
+      "license_file": null,
+      "name": "simd-adler32",
+      "source": {
+        "archive_sha256": "3a219298ac11a56ea9a6d2120044824d6f01aeb034955e7af7bc16858527deea",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "0.3.10"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/syn-3.0.9/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "d78c8dee4c7bf0e14673097256fed6142ce9d3b85a408189d07482442145823b",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "archive_path": "licenses/packages/syn-3.0.9/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "d78c8dee4c7bf0e14673097256fed6142ce9d3b85a408189d07482442145823b",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "id": "pkg:cargo/syn@3.0.9",
+      "license_expression": "MIT OR Apache-2.0",
+      "license_file": null,
+      "name": "syn",
+      "source": {
+        "archive_sha256": "d78c8dee4c7bf0e14673097256fed6142ce9d3b85a408189d07482442145823b",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "3.0.9"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/thiserror-impl-2.0.21/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "fe5197923287db20a58125f0bc85c062f7f2c892de97b18c356f9efb14b28524",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "archive_path": "licenses/packages/thiserror-impl-2.0.21/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "fe5197923287db20a58125f0bc85c062f7f2c892de97b18c356f9efb14b28524",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "id": "pkg:cargo/thiserror-impl@2.0.21",
+      "license_expression": "MIT OR Apache-2.0",
+      "license_file": null,
+      "name": "thiserror-impl",
+      "source": {
+        "archive_sha256": "fe5197923287db20a58125f0bc85c062f7f2c892de97b18c356f9efb14b28524",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "2.0.21"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/thiserror-2.0.21/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "09e52cb86a36cede5cb101bf8908837b3e4c6e5e59fe7fd85c23fb56200d189e",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "archive_path": "licenses/packages/thiserror-2.0.21/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "09e52cb86a36cede5cb101bf8908837b3e4c6e5e59fe7fd85c23fb56200d189e",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "id": "pkg:cargo/thiserror@2.0.21",
+      "license_expression": "MIT OR Apache-2.0",
+      "license_file": null,
+      "name": "thiserror",
+      "source": {
+        "archive_sha256": "09e52cb86a36cede5cb101bf8908837b3e4c6e5e59fe7fd85c23fb56200d189e",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "2.0.21"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/tinyvec-1.13.3/LICENSE-APACHE.md",
+          "origin": {
+            "archive_sha256": "fd3ca314f692efd6c868f8408f53fe444634a845f96c028b97d35f6a1f79f0ee",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE.md",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "archive_path": "licenses/packages/tinyvec-1.13.3/LICENSE-MIT.md",
+          "origin": {
+            "archive_sha256": "fd3ca314f692efd6c868f8408f53fe444634a845f96c028b97d35f6a1f79f0ee",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT.md",
+          "sha256": "fd80a26fbb3f644af1fa994134446702932968519797227e07a1368dea80f0bc"
+        },
+        {
+          "archive_path": "licenses/packages/tinyvec-1.13.3/LICENSE-ZLIB.md",
+          "origin": {
+            "archive_sha256": "fd3ca314f692efd6c868f8408f53fe444634a845f96c028b97d35f6a1f79f0ee",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-ZLIB.md",
+          "sha256": "84b34dd7608f7fb9b17bd588a6bf392bf7de504e2716f024a77d89f1b145a151"
+        }
+      ],
+      "id": "pkg:cargo/tinyvec@1.13.3",
+      "license_expression": "Zlib OR Apache-2.0 OR MIT",
+      "license_file": null,
+      "name": "tinyvec",
+      "source": {
+        "archive_sha256": "fd3ca314f692efd6c868f8408f53fe444634a845f96c028b97d35f6a1f79f0ee",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "1.13.3"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/toml-1.2.1+spec-1.1.0/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "d5755c51863cdac711f1956baf8eb9588e060755f7d3c4c979e70ea1e1f32cd7",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "249fdb6694467dd615b259f7ddde07be3f8ae5a72cecebb0e24f6629af4215fe"
+        },
+        {
+          "archive_path": "licenses/packages/toml-1.2.1+spec-1.1.0/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "d5755c51863cdac711f1956baf8eb9588e060755f7d3c4c979e70ea1e1f32cd7",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6"
+        }
+      ],
+      "id": "pkg:cargo/toml@1.2.1%2Bspec-1.1.0",
+      "license_expression": "MIT OR Apache-2.0",
+      "license_file": null,
+      "name": "toml",
+      "source": {
+        "archive_sha256": "d5755c51863cdac711f1956baf8eb9588e060755f7d3c4c979e70ea1e1f32cd7",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "1.2.1+spec-1.1.0"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/toml_datetime-1.1.3+spec-1.1.0/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "173f25c883cd2176a2d8212155638c0a60d484a9d84546d270866f40f56b6e49",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "249fdb6694467dd615b259f7ddde07be3f8ae5a72cecebb0e24f6629af4215fe"
+        },
+        {
+          "archive_path": "licenses/packages/toml_datetime-1.1.3+spec-1.1.0/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "173f25c883cd2176a2d8212155638c0a60d484a9d84546d270866f40f56b6e49",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6"
+        }
+      ],
+      "id": "pkg:cargo/toml_datetime@1.1.3%2Bspec-1.1.0",
+      "license_expression": "MIT OR Apache-2.0",
+      "license_file": null,
+      "name": "toml_datetime",
+      "source": {
+        "archive_sha256": "173f25c883cd2176a2d8212155638c0a60d484a9d84546d270866f40f56b6e49",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "1.1.3+spec-1.1.0"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/toml_parser-1.1.5+spec-1.1.0/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "baa693a8032d7e1cada7d0041e96126df243179ff061456783ac7f12bda4744c",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "249fdb6694467dd615b259f7ddde07be3f8ae5a72cecebb0e24f6629af4215fe"
+        },
+        {
+          "archive_path": "licenses/packages/toml_parser-1.1.5+spec-1.1.0/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "baa693a8032d7e1cada7d0041e96126df243179ff061456783ac7f12bda4744c",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6"
+        }
+      ],
+      "id": "pkg:cargo/toml_parser@1.1.5%2Bspec-1.1.0",
+      "license_expression": "MIT OR Apache-2.0",
+      "license_file": null,
+      "name": "toml_parser",
+      "source": {
+        "archive_sha256": "baa693a8032d7e1cada7d0041e96126df243179ff061456783ac7f12bda4744c",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "1.1.5+spec-1.1.0"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/toml_writer-1.2.0+spec-1.1.0/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "009dbb7700f11c55ef83aebbe4c0e9cf1f1ac0844bd8d6f00dc38f302026e13a",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "249fdb6694467dd615b259f7ddde07be3f8ae5a72cecebb0e24f6629af4215fe"
+        },
+        {
+          "archive_path": "licenses/packages/toml_writer-1.2.0+spec-1.1.0/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "009dbb7700f11c55ef83aebbe4c0e9cf1f1ac0844bd8d6f00dc38f302026e13a",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6"
+        }
+      ],
+      "id": "pkg:cargo/toml_writer@1.2.0%2Bspec-1.1.0",
+      "license_expression": "MIT OR Apache-2.0",
+      "license_file": null,
+      "name": "toml_writer",
+      "source": {
+        "archive_sha256": "009dbb7700f11c55ef83aebbe4c0e9cf1f1ac0844bd8d6f00dc38f302026e13a",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "1.2.0+spec-1.1.0"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/twox-hash-2.1.5/LICENSE.txt",
+          "origin": {
+            "archive_sha256": "86a801b3cea342a06d468c8710662aa29e5e05e4f5c0d62f00bbb7f2ad7941c2",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE.txt",
+          "sha256": "f59bcb1c02654665f78a5f290bae76b6358137675f6459f51e6d474a4623d8ea"
+        }
+      ],
+      "id": "pkg:cargo/twox-hash@2.1.5",
+      "license_expression": "MIT",
+      "license_file": null,
+      "name": "twox-hash",
+      "source": {
+        "archive_sha256": "86a801b3cea342a06d468c8710662aa29e5e05e4f5c0d62f00bbb7f2ad7941c2",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "2.1.5"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/typenum-1.20.1/LICENSE",
+          "origin": {
+            "archive_sha256": "b6f5e870be6c3b371b77fe0ee0bafb859fa4964b4404c27de1d380043c4dda20",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE",
+          "sha256": "db11fec9946737df39ca3898d9cd8c10ec6f6c3a884a6802b0ad0b81b4e8f23a"
+        },
+        {
+          "archive_path": "licenses/packages/typenum-1.20.1/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "b6f5e870be6c3b371b77fe0ee0bafb859fa4964b4404c27de1d380043c4dda20",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "516b24e051bf5630880ebbd55c40a25ce9552ebaf8970a53e8976eb70e522406"
+        },
+        {
+          "archive_path": "licenses/packages/typenum-1.20.1/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "b6f5e870be6c3b371b77fe0ee0bafb859fa4964b4404c27de1d380043c4dda20",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "a825bd853ab71619a4923d7b4311221427848070ff44d990da39b0b274c1683f"
+        }
+      ],
+      "id": "pkg:cargo/typenum@1.20.1",
+      "license_expression": "MIT OR Apache-2.0",
+      "license_file": null,
+      "name": "typenum",
+      "source": {
+        "archive_sha256": "b6f5e870be6c3b371b77fe0ee0bafb859fa4964b4404c27de1d380043c4dda20",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "1.20.1"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/unicode-ident-1.0.27/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "archive_path": "licenses/packages/unicode-ident-1.0.27/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "archive_path": "licenses/packages/unicode-ident-1.0.27/LICENSE-UNICODE",
+          "origin": {
+            "archive_sha256": "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-UNICODE",
+          "sha256": "f7db81051789b729fea528a63ec4c938fdcb93d9d61d97dc8cc2e9df6d47f2a1"
+        }
+      ],
+      "id": "pkg:cargo/unicode-ident@1.0.27",
+      "license_expression": "(MIT OR Apache-2.0) AND Unicode-3.0",
+      "license_file": null,
+      "name": "unicode-ident",
+      "source": {
+        "archive_sha256": "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "1.0.27"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/winnow-1.0.5/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "8c3b93199df0ab874cdf0c6a94f0a0dc3423fe41f1cafb62b8bd7b1deb277aef",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "cb5aedb296c5246d1f22e9099f925a65146f9f0d6b4eebba97fd27a6cdbbab2d"
+        }
+      ],
+      "id": "pkg:cargo/winnow@1.0.5",
+      "license_expression": "MIT",
+      "license_file": null,
+      "name": "winnow",
+      "source": {
+        "archive_sha256": "8c3b93199df0ab874cdf0c6a94f0a0dc3423fe41f1cafb62b8bd7b1deb277aef",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "1.0.5"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/zmij-1.0.23/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b",
+            "kind": "registry-archive"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ],
+      "id": "pkg:cargo/zmij@1.0.23",
+      "license_expression": "MIT",
+      "license_file": null,
+      "name": "zmij",
+      "source": {
+        "archive_sha256": "29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "1.0.23"
+    },
+    {
+      "coverage": "selected-release-build-graph",
+      "documents": [
+        {
+          "archive_path": "licenses/packages/zstd-zero-0.2.1/LICENSE-APACHE",
+          "origin": {
+            "archive_sha256": "8c9e7d61d9b0d8286f3a001c7dd673e2c2d1f51c157dd8f1e1e566b9cb50ab9e",
+            "kind": "source-supplement",
+            "repository": "https://github.com/pawelchcki/oci-zero",
+            "revision": "3f6645e346edb742ef68cbe143838cf01652ff32",
+            "url": "https://raw.githubusercontent.com/pawelchcki/oci-zero/3f6645e346edb742ef68cbe143838cf01652ff32/LICENSE-APACHE",
+            "vcs_path": "zstd-zero"
+          },
+          "original_path": "LICENSE-APACHE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        {
+          "archive_path": "licenses/packages/zstd-zero-0.2.1/LICENSE-MIT",
+          "origin": {
+            "archive_sha256": "8c9e7d61d9b0d8286f3a001c7dd673e2c2d1f51c157dd8f1e1e566b9cb50ab9e",
+            "kind": "source-supplement",
+            "repository": "https://github.com/pawelchcki/oci-zero",
+            "revision": "3f6645e346edb742ef68cbe143838cf01652ff32",
+            "url": "https://raw.githubusercontent.com/pawelchcki/oci-zero/3f6645e346edb742ef68cbe143838cf01652ff32/LICENSE-MIT",
+            "vcs_path": "zstd-zero"
+          },
+          "original_path": "LICENSE-MIT",
+          "sha256": "bd518d3c5beae04045f02a6ed307c45cadfa4d0fc2939ccaf45a1eb905354afe"
+        }
+      ],
+      "id": "pkg:cargo/zstd-zero@0.2.1",
+      "license_expression": "MIT OR Apache-2.0",
+      "license_file": null,
+      "name": "zstd-zero",
+      "source": {
+        "archive_sha256": "8c9e7d61d9b0d8286f3a001c7dd673e2c2d1f51c157dd8f1e1e566b9cb50ab9e",
+        "kind": "registry",
+        "registry": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "0.2.1"
+    },
+    {
+      "coverage": {
+        "inputs": [
+          "libclang_rt.builtins.static.a",
+          "hermetic Linux compiler-rt CRT objects"
+        ],
+        "text": "Selected hermetic compiler runtime and CRT source notices."
+      },
+      "disposition": "supplied-runtime-input-notices",
+      "documents": [
+        {
+          "archive_path": "licenses/runtime/hermetic-llvm-compiler-rt-23.1.2/compiler-rt/LICENSE.TXT",
+          "origin": {
+            "input_path": "release/notice-inputs/runtime/hermetic-llvm-compiler-rt-23.1.2/compiler-rt/LICENSE.TXT",
+            "original_path": "compiler-rt/LICENSE.TXT",
+            "sha256": "1a8f1058753f1ba890de984e48f0242a3a5c29a6a8f2ed9fd813f36985387e8d"
+          },
+          "original_path": "compiler-rt/LICENSE.TXT",
+          "sha256": "1a8f1058753f1ba890de984e48f0242a3a5c29a6a8f2ed9fd813f36985387e8d"
+        }
+      ],
+      "id": "runtime:hermetic-llvm-compiler-rt-23.1.2",
+      "license_expression": "Apache-2.0 WITH LLVM-exception",
+      "name": "Hermetic LLVM compiler-rt",
+      "source": {
+        "archive_prefix": "llvm-project-23.1.2.src",
+        "archive_sha256": "271da53a2feb0cb221a9276a14268a3b76ad802c7fc8fb1098291a43b06e4c56",
+        "kind": "source-archive",
+        "provider_module": "llvm",
+        "provider_version": "0.8.27",
+        "revision": "llvmorg-23.1.2-r1",
+        "url": "https://github.com/hermeticbuild/llvm-redist/releases/download/llvmorg-23.1.2-r1/llvm-project-23.1.2.src.tar.zst"
+      },
+      "status": "complete",
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "23.1.2"
+    },
+    {
+      "coverage": {
+        "inputs": [
+          "compiler_builtins rlib in each Rust target sysroot"
+        ],
+        "text": "Compiler builtins shipped with the selected Rust standard-library distribution. The complete upstream license file preserves the compiler-builtins, libm and original-work distinctions."
+      },
+      "disposition": "embedded-runtime",
+      "documents": [
+        {
+          "archive_path": "licenses/runtime/rust-compiler-builtins-0.1.160/library/compiler-builtins/LICENSE.txt",
+          "origin": {
+            "input_path": "release/notice-inputs/runtime/rust-compiler-builtins-0.1.160/library/compiler-builtins/LICENSE.txt",
+            "original_path": "library/compiler-builtins/LICENSE.txt",
+            "sha256": "ab6eec6caf0fa5775e411c7a8bc6a45c4ef2956b0980b157ab74fc5cd62a928b"
+          },
+          "original_path": "library/compiler-builtins/LICENSE.txt",
+          "sha256": "ab6eec6caf0fa5775e411c7a8bc6a45c4ef2956b0980b157ab74fc5cd62a928b"
+        }
+      ],
+      "id": "runtime:rust-compiler-builtins-0.1.160",
+      "license_expression": "MIT AND Apache-2.0 WITH LLVM-exception AND (MIT OR Apache-2.0)",
+      "name": "Rust compiler-builtins",
+      "source": {
+        "kind": "git",
+        "license_url": "https://raw.githubusercontent.com/rust-lang/rust/59807616e1fa2540724bfbac14d7976d7e4a3860/library/compiler-builtins/LICENSE.txt",
+        "manifest_path": "library/compiler-builtins/compiler-builtins/Cargo.toml",
+        "manifest_sha256": "4d434596c0576fd1454e2de88f826d91518688fa2c3c46fff75c1f31471c4b01",
+        "path": "library/compiler-builtins",
+        "revision": "59807616e1fa2540724bfbac14d7976d7e4a3860",
+        "url": "https://github.com/rust-lang/rust"
+      },
+      "status": "complete",
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "0.1.160"
+    },
+    {
+      "coverage": {
+        "declared_default_license": "Apache-2.0 OR MIT, except as recorded in COPYRIGHT-library.html and individual source files.",
+        "inputs": [
+          "Rust 1.95.0 target standard-library rlibs",
+          "share/doc/rust/COPYRIGHT-library.html",
+          "Apache-2.0, MIT, Unicode-3.0 and BSD-2-Clause texts referenced by the in-tree attribution"
+        ],
+        "target_dispositions": {
+          "aarch64-apple-darwin": {
+            "external_imports": [
+              "libiconv.2.dylib",
+              "libSystem.B.dylib",
+              "Foundation.framework",
+              "libc++.1.dylib"
+            ],
+            "scope": "Imports observed in the retained native Mach-O. These system libraries are not archive members. Static compiler runtime inputs have separate LLVM notice coverage."
+          },
+          "aarch64-pc-windows-msvc": {
+            "external_imports": [
+              "VCRUNTIME140.dll",
+              "UCRT API DLLs",
+              "KERNEL32.dll",
+              "ntdll.dll",
+              "bcryptprimitives.dll",
+              "Windows synchronization API DLL"
+            ],
+            "scope": "Imports observed in the retained native PE. The release selects the native MSVC linker. Imported DLLs are not archive members; this observation does not assert absence of static CRT startup/support objects."
+          },
+          "x86_64-apple-darwin": {
+            "scope": "The maintained native Darwin configuration uses system imports and the separately covered LLVM compiler runtime. Exact imported-library confirmation remains part of native release evidence."
+          },
+          "x86_64-pc-windows-msvc": {
+            "external_imports": [
+              "VCRUNTIME140.dll",
+              "UCRT API DLLs",
+              "KERNEL32.dll",
+              "ntdll.dll",
+              "bcryptprimitives.dll",
+              "Windows synchronization API DLL"
+            ],
+            "scope": "Imports observed in the retained native PE. The release selects the native MSVC linker. Imported DLLs are not archive members; this observation does not assert absence of static CRT startup/support objects."
+          }
+        },
+        "text": "Rust standard-library source attribution and bundled dependency notices from the matching Rust compiler distribution. The aggregate HTML preserves individual license expressions and copyrights. Supporting in-tree license texts accompany the HTML; this aggregate does not assign one license expression to every embedded third-party component."
+      },
+      "disposition": "embedded-runtime",
+      "documents": [
+        {
+          "archive_path": "licenses/runtime/rust-standard-library-1.95.0/share/doc/rust/COPYRIGHT-library.html",
+          "origin": {
+            "input_path": "release/notice-inputs/runtime/rust-standard-library-1.95.0/share/doc/rust/COPYRIGHT-library.html",
+            "original_path": "share/doc/rust/COPYRIGHT-library.html",
+            "sha256": "90567e2718bf7fd65a71a3a43c5596488e80e5f51ed02bfea6fec54458b5f3d1"
+          },
+          "original_path": "share/doc/rust/COPYRIGHT-library.html",
+          "sha256": "90567e2718bf7fd65a71a3a43c5596488e80e5f51ed02bfea6fec54458b5f3d1"
+        },
+        {
+          "archive_path": "licenses/runtime/rust-standard-library-1.95.0/share/doc/rust/licenses/Apache-2.0.txt",
+          "origin": {
+            "input_path": "release/notice-inputs/runtime/rust-standard-library-1.95.0/share/doc/rust/licenses/Apache-2.0.txt",
+            "original_path": "share/doc/rust/licenses/Apache-2.0.txt",
+            "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff"
+          },
+          "original_path": "share/doc/rust/licenses/Apache-2.0.txt",
+          "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff"
+        },
+        {
+          "archive_path": "licenses/runtime/rust-standard-library-1.95.0/share/doc/rust/licenses/BSD-2-Clause.txt",
+          "origin": {
+            "input_path": "release/notice-inputs/runtime/rust-standard-library-1.95.0/share/doc/rust/licenses/BSD-2-Clause.txt",
+            "original_path": "share/doc/rust/licenses/BSD-2-Clause.txt",
+            "sha256": "f32fb3b417a194167cfad068223fc975ba96c5960513a10f66a3c28720aec1df"
+          },
+          "original_path": "share/doc/rust/licenses/BSD-2-Clause.txt",
+          "sha256": "f32fb3b417a194167cfad068223fc975ba96c5960513a10f66a3c28720aec1df"
+        },
+        {
+          "archive_path": "licenses/runtime/rust-standard-library-1.95.0/share/doc/rust/licenses/MIT.txt",
+          "origin": {
+            "input_path": "release/notice-inputs/runtime/rust-standard-library-1.95.0/share/doc/rust/licenses/MIT.txt",
+            "original_path": "share/doc/rust/licenses/MIT.txt",
+            "sha256": "b85dcd3e453d05982552c52b5fc9e0bdd6d23c6f8e844b984a88af32570b0cc0"
+          },
+          "original_path": "share/doc/rust/licenses/MIT.txt",
+          "sha256": "b85dcd3e453d05982552c52b5fc9e0bdd6d23c6f8e844b984a88af32570b0cc0"
+        },
+        {
+          "archive_path": "licenses/runtime/rust-standard-library-1.95.0/share/doc/rust/licenses/Unicode-3.0.txt",
+          "origin": {
+            "input_path": "release/notice-inputs/runtime/rust-standard-library-1.95.0/share/doc/rust/licenses/Unicode-3.0.txt",
+            "original_path": "share/doc/rust/licenses/Unicode-3.0.txt",
+            "sha256": "f5062c9a188d81dfe66b56db4182dcf9e4b17c0d9b0d311a8e20b3a1b075c443"
+          },
+          "original_path": "share/doc/rust/licenses/Unicode-3.0.txt",
+          "sha256": "f5062c9a188d81dfe66b56db4182dcf9e4b17c0d9b0d311a8e20b3a1b075c443"
+        }
+      ],
+      "id": "runtime:rust-standard-library-1.95.0",
+      "license_expression": null,
+      "name": "Rust standard library",
+      "source": {
+        "archive_prefix": "rustc-1.95.0-aarch64-apple-darwin/rustc",
+        "archive_sha256": "149e85a285b6eba58eb6c8bdf7deb1b93763890598e62cb635a712e3a8454f04",
+        "distribution_manifest_sha256": "821ff14e4c4a1cbe1e8915f35aff0a3fbbdf8d293ad48ab8f31e3b0440c581f9",
+        "distribution_manifest_url": "https://static.rust-lang.org/dist/channel-rust-1.95.0.toml",
+        "kind": "rust-distribution",
+        "revision": "59807616e1fa2540724bfbac14d7976d7e4a3860",
+        "standard_library_archives": [
+          {
+            "sha256": "9b30089b0f767cb91b2190ffec55a9beeb2a21a1405d8da0f664d7e09d08e6d8",
+            "target": "aarch64-apple-darwin",
+            "url": "https://static.rust-lang.org/dist/2026-04-16/rust-std-1.95.0-aarch64-apple-darwin.tar.xz"
+          },
+          {
+            "sha256": "be21b5a8a71c49b4dcbc19956233b0de7bfda3ee3c8a199148299f867e95cb42",
+            "target": "aarch64-pc-windows-msvc",
+            "url": "https://static.rust-lang.org/dist/2026-04-16/rust-std-1.95.0-aarch64-pc-windows-msvc.tar.xz"
+          },
+          {
+            "sha256": "3a21b271b1ff973b94d69b25e7a39992f9fbcae1ab6d9475844a23e6ad3908ac",
+            "target": "aarch64-unknown-linux-gnu",
+            "url": "https://static.rust-lang.org/dist/2026-04-16/rust-std-1.95.0-aarch64-unknown-linux-gnu.tar.xz"
+          },
+          {
+            "sha256": "f6710416ed9a7d5cf2a15efa761eb79a1deeb43f9961bbe05cc97bec4ef9064a",
+            "target": "aarch64-unknown-linux-musl",
+            "url": "https://static.rust-lang.org/dist/2026-04-16/rust-std-1.95.0-aarch64-unknown-linux-musl.tar.xz"
+          },
+          {
+            "sha256": "2be13c14122b8d4d09b7f7c434fca9ae7215ec72049944189c88c4d9128ce504",
+            "target": "x86_64-apple-darwin",
+            "url": "https://static.rust-lang.org/dist/2026-04-16/rust-std-1.95.0-x86_64-apple-darwin.tar.xz"
+          },
+          {
+            "sha256": "7c659bdc88646e7e1befa370881bd311be87b26f006933a28b40dcab2f7cc832",
+            "target": "x86_64-pc-windows-msvc",
+            "url": "https://static.rust-lang.org/dist/2026-04-16/rust-std-1.95.0-x86_64-pc-windows-msvc.tar.xz"
+          },
+          {
+            "sha256": "047ea7098803d3500fa1072e9cee5392697e21525559e4458128a2bf874aa382",
+            "target": "x86_64-unknown-linux-gnu",
+            "url": "https://static.rust-lang.org/dist/2026-04-16/rust-std-1.95.0-x86_64-unknown-linux-gnu.tar.xz"
+          },
+          {
+            "sha256": "aee540abf132920f791ef781489851a078d69dff493fb628d49c1d573f92bb3a",
+            "target": "x86_64-unknown-linux-musl",
+            "url": "https://static.rust-lang.org/dist/2026-04-16/rust-std-1.95.0-x86_64-unknown-linux-musl.tar.xz"
+          }
+        ],
+        "url": "https://static.rust-lang.org/dist/2026-04-16/rustc-1.95.0-aarch64-apple-darwin.tar.xz"
+      },
+      "status": "complete",
+      "targets": [
+        "aarch64-apple-darwin",
+        "aarch64-pc-windows-msvc",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-apple-darwin",
+        "x86_64-pc-windows-msvc",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl"
+      ],
+      "version": "1.95.0"
+    }
+  ],
+  "coverage": "Selected release build graph, including build and proc-macro inputs, plus explicitly mapped native runtime notices; this is not a runtime reachability claim.",
+  "runtime_target_coverage": {
+    "evidence": {
+      "observed": "Mach-O load commands import /usr/lib/libSystem.B.dylib, /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation and /usr/lib/libc++.1.dylib. The optimized Rustc action of the release configuration passes the hermetic LLVM 23.1.2 libclang_rt.builtins.static.a as a link argument. Rust distribution and compiler-builtins notices cover the Rust runtime. Import observations do not imply absence of static runtime code.",
+      "reference_binary_sha256": "4a8b8e55f804b7a0b859ed2779a5d896564a30be98abfce7389684fcfc5e3cd9",
+      "reference_candidate": "d5f62ac2fbeb9e91dc46e99bf509a7d1d93b11f5",
+      "reference_collection": "Collected at the candidate with llvm module 0.8.27 (LLVM 23.1.2) and Rust 1.95.0: a release-configuration build and an aquery of its Rustc action on a macOS arm64 host.",
+      "scope": "Finite selected runtime input coverage. This is not native release qualification or a blanket license-compliance determination."
+    },
+    "status": "complete",
+    "target": "x86_64-apple-darwin"
+  },
+  "schema_version": 1,
+  "target": "x86_64-apple-darwin"
+}

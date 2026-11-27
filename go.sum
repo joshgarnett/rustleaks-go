@@ -1,0 +1,16 @@
+github.com/joshgarnett/rustleaks-go/lib/darwin-amd64 v0.3.0-alpha.1 h1:dbt3a7mBl4Cq7MxK28EkdUjnfT26DW6T9DL+haAc5rA=
+github.com/joshgarnett/rustleaks-go/lib/darwin-amd64 v0.3.0-alpha.1/go.mod h1:2RVcaOX81zFG9S+dL2jWN2P7A6tuvI6kZ9bh1YRL2XI=
+github.com/joshgarnett/rustleaks-go/lib/darwin-arm64 v0.3.0-alpha.1 h1:my4M448ooLLsCiUlHBds8GxTjAO1yF0tTG1CVyfzeyU=
+github.com/joshgarnett/rustleaks-go/lib/darwin-arm64 v0.3.0-alpha.1/go.mod h1:TGAXw9F63vkxDOnIt3VWUTV681t67W9K0hFtqwh0W0M=
+github.com/joshgarnett/rustleaks-go/lib/linux-amd64 v0.3.0-alpha.1 h1:imNn92QDWW7rNivD3PWh0hmsX1GhU8tcuj9Ht22NA90=
+github.com/joshgarnett/rustleaks-go/lib/linux-amd64 v0.3.0-alpha.1/go.mod h1:MpXY54FahDxJ0/Q54YN/ExL8Xsr5cxIu5uvGw0PbwsU=
+github.com/joshgarnett/rustleaks-go/lib/linux-amd64-musl v0.3.0-alpha.1 h1:9B+eMhd1gFm4Jo1TF05Bu+eQWXij++jPiHENOoNkSPs=
+github.com/joshgarnett/rustleaks-go/lib/linux-amd64-musl v0.3.0-alpha.1/go.mod h1:1b4JYPtWRSJD/PNGZ+YJeMtLVtfGt5+d6CfdjFZIJ24=
+github.com/joshgarnett/rustleaks-go/lib/linux-arm64 v0.3.0-alpha.1 h1:YGLJUl+udtSOHYhulP0ly3ifp3LGdo7CzqCorxJ85jE=
+github.com/joshgarnett/rustleaks-go/lib/linux-arm64 v0.3.0-alpha.1/go.mod h1:mYQeGVGPPXPEUPwtLJABy7ukrWE0TTZuukjxMZLEPhA=
+github.com/joshgarnett/rustleaks-go/lib/linux-arm64-musl v0.3.0-alpha.1 h1:QakPQXtDmPQ+/OmWEWXRlIuBc4xhnrOnGNLmc2dd9/4=
+github.com/joshgarnett/rustleaks-go/lib/linux-arm64-musl v0.3.0-alpha.1/go.mod h1:PFSjzXcmXNgHvgrimlJIUCyFsCRPASayN/lGIh3roag=
+github.com/joshgarnett/rustleaks-go/lib/windows-amd64 v0.3.0-alpha.1 h1:fT1FfnmdwkeAIVe1lndfSKHqntYne/BqkAT9X8O+pIU=
+github.com/joshgarnett/rustleaks-go/lib/windows-amd64 v0.3.0-alpha.1/go.mod h1:vxmEk6y3TV2vVrzB7NPMge4Y3PPoDQniNClaD2hJBFE=
+github.com/joshgarnett/rustleaks-go/lib/windows-arm64 v0.3.0-alpha.1 h1:KqDVTvBDGvFJeq3nRQAyMnZnKdn0FxU3sEL71DdAiPc=
+github.com/joshgarnett/rustleaks-go/lib/windows-arm64 v0.3.0-alpha.1/go.mod h1:+kvG+a8C1lEYEQCgv+vwiURcQgNUM0Jn+HtRfeo+IeI=
