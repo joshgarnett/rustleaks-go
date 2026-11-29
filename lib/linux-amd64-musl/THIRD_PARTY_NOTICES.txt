@@ -1,7 +1,7 @@
-Third-party notices for github.com/joshgarnett/rustleaks-go/lib/linux-amd64-musl v0.3.0-alpha.2
+Third-party notices for github.com/joshgarnett/rustleaks-go/lib/linux-amd64-musl v0.3.0-alpha.3
 
 This module holds librustleaks_ffi.a, the Rustleaks native library for Linux
-on x86_64 with musl, which Rustleaks 0.3.0-alpha.2 built for the Rust target
+on x86_64 with musl, which Rustleaks 0.3.0-alpha.3 built for the Rust target
 x86_64-unknown-linux-musl. This file lists the third-party components in
 that library and gives each license and notice text once. The LICENSE and
 NOTICE files next to this file cover Rustleaks itself.
@@ -12,8 +12,8 @@ build time.
 
 The full notice catalog of the release build for this target, which also
 covers the rustleaks command, is the licenses/ folder of
-rustleaks-0.3.0-alpha.2-x86_64-unknown-linux-musl.tar.gz in
-https://github.com/joshgarnett/rustleaks/releases/tag/v0.3.0-alpha.2
+rustleaks-0.3.0-alpha.3-x86_64-unknown-linux-musl.tar.gz in
+https://github.com/joshgarnett/rustleaks/releases/tag/v0.3.0-alpha.3
 
 1. Components
 =============
@@ -28,7 +28,7 @@ proc-macro2                1.0.107           MIT OR Apache-2.0
 quote                      1.0.47            MIT OR Apache-2.0
 regex-automata             0.4.19            MIT OR Apache-2.0
 regex-syntax               0.8.12            MIT OR Apache-2.0
-rustleaks-core             0.3.0-alpha.2     MIT AND BSD-3-Clause AND Apache-2.0
+rustleaks-core             0.3.0-alpha.3     MIT AND BSD-3-Clause AND Apache-2.0
 semver                     1.0.28            MIT OR Apache-2.0
 serde                      1.0.229           MIT OR Apache-2.0
 serde_core                 1.0.229           MIT OR Apache-2.0
@@ -103,7 +103,7 @@ regex-syntax 0.8.12
   LICENSE-MIT: text 8
   src/unicode_tables/LICENSE-UNICODE: text 9
 
-rustleaks-core 0.3.0-alpha.2
+rustleaks-core 0.3.0-alpha.3
   License: MIT AND BSD-3-Clause AND Apache-2.0
   Source: https://github.com/joshgarnett/rustleaks
   crates/rustleaks-core/LICENSE: text 10
@@ -1245,7 +1245,7 @@ written authorization of the copyright holder.
 Text 10
 -------
 Used by:
-- rustleaks-core 0.3.0-alpha.2, crates/rustleaks-core/LICENSE
+- rustleaks-core 0.3.0-alpha.3, crates/rustleaks-core/LICENSE
 
 MIT License
 
@@ -1272,7 +1272,7 @@ SOFTWARE.
 Text 11
 -------
 Used by:
-- rustleaks-core 0.3.0-alpha.2, crates/rustleaks-core/NOTICE
+- rustleaks-core 0.3.0-alpha.3, crates/rustleaks-core/NOTICE
 
 This project is an independent Rust implementation derived from observable
 behavior and MIT-licensed materials in Gitleaks:
@@ -1347,7 +1347,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 Text 12
 -------
 Used by:
-- rustleaks-core 0.3.0-alpha.2, crates/rustleaks-core/data/LICENSE.tiktoken
+- rustleaks-core 0.3.0-alpha.3, crates/rustleaks-core/data/LICENSE.tiktoken
 
 MIT License
 
@@ -1374,7 +1374,7 @@ SOFTWARE.
 Text 13
 -------
 Used by:
-- rustleaks-core 0.3.0-alpha.2, crates/rustleaks-core/data/LICENSE.tiktoken-rs
+- rustleaks-core 0.3.0-alpha.3, crates/rustleaks-core/data/LICENSE.tiktoken-rs
 
 MIT License
 
@@ -1401,7 +1401,7 @@ SOFTWARE.
 Text 14
 -------
 Used by:
-- rustleaks-core 0.3.0-alpha.2, crates/rustleaks-core/default/LICENSE.betterleaks
+- rustleaks-core 0.3.0-alpha.3, crates/rustleaks-core/default/LICENSE.betterleaks
 
 MIT License
 
@@ -1428,7 +1428,7 @@ SOFTWARE.
 Text 15
 -------
 Used by:
-- rustleaks-core 0.3.0-alpha.2, crates/rustleaks-core/default/LICENSE.kingfisher
+- rustleaks-core 0.3.0-alpha.3, crates/rustleaks-core/default/LICENSE.kingfisher
 
                                  Apache License
                            Version 2.0, January 2004
@@ -1635,7 +1635,7 @@ Used by:
 Text 16
 -------
 Used by:
-- rustleaks-core 0.3.0-alpha.2, crates/rustleaks-core/default/LICENSE.veles
+- rustleaks-core 0.3.0-alpha.3, crates/rustleaks-core/default/LICENSE.veles
 
 
                                  Apache License
@@ -1902,7 +1902,7 @@ THE SOFTWARE.
 Text 17
 -------
 Used by:
-- rustleaks-core 0.3.0-alpha.2, crates/rustleaks-core/default/NOTICE
+- rustleaks-core 0.3.0-alpha.3, crates/rustleaks-core/default/NOTICE
 
 Additional native rule-pack attribution
 
