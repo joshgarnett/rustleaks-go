@@ -2,7 +2,7 @@ This project is an independent Rust implementation derived from observable
 behavior and MIT-licensed materials in Gitleaks:
 
   https://github.com/gitleaks/gitleaks
-  pinned commit b58d3f102cf3a2c84cb7f923d05c25c9b1aed84b
+  starting commit b58d3f102cf3a2c84cb7f923d05c25c9b1aed84b
 
 Gitleaks copyright and license notices remain applicable to copied or adapted
 configuration, fixtures, and test-derived material. This project is not an
@@ -33,10 +33,10 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-The Eisel-Lemire conversion routine and detailed powers-of-ten table in
-`crates/rustleaks-core/src/config/eisel_lemire.rs` are adapted from Go's
-`strconv` package. The generated simple-lowercase ranges in
-`crates/rustleaks-core/src/go_lowercase_tables.rs` are derived from Go's
+The hexadecimal float reading in `parse_hex_float` and `go_atof_hex` in
+`crates/rustleaks-core/src/config/loader.rs` is adapted from `readFloat` and
+`atofHex` in Go's `strconv` package. The generated simple-lowercase ranges
+in `crates/rustleaks-core/src/go_lowercase_tables.rs` are derived from Go's
 Unicode 15.0.0 tables. That material is licensed under the following BSD
 terms:
 

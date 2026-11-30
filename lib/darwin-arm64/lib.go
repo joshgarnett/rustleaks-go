@@ -3,7 +3,7 @@
 // Package lib links the Rustleaks native library for macOS on ARM64.
 //
 // It is part of github.com/joshgarnett/rustleaks-go, which imports it on
-// this platform. It has no API. Release 0.3.0-alpha.3 of Rustleaks built
+// this platform. It has no API. Release 0.3.0 of Rustleaks built
 // native/librustleaks_ffi.a.
 package lib
 
