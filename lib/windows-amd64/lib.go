@@ -4,7 +4,7 @@
 //
 // It is part of github.com/joshgarnett/rustleaks-go, which imports it on
 // this platform and writes the DLL to the user cache folder on first use.
-// Release 0.3.0 of Rustleaks built rustleaks_ffi.dll.
+// Release 0.3.1 of Rustleaks built rustleaks_ffi.dll.
 package lib
 
 import _ "embed"
@@ -16,9 +16,9 @@ var DLLGzip []byte
 
 const (
 	// Version is the Rustleaks version of the DLL.
-	Version = "0.3.0"
+	Version = "0.3.1"
 	// DLLSHA256 is the SHA-256 of the uncompressed DLL, in lowercase hex.
-	DLLSHA256 = "b5c64e00ff22afa6474b40a5e50cf0d7aa7486b80ea77a91e4a6caee19fb4605"
+	DLLSHA256 = "648fbf5ddb8b141fe6206aac58b36b4184e62b63c236a77997d43489e6100b07"
 	// DLLGzipSHA256 is the SHA-256 of DLLGzip, in lowercase hex.
-	DLLGzipSHA256 = "23f55ff3af2565be91111f9300a2fb18eb0be993a7e2a207366abbf5410e337a"
+	DLLGzipSHA256 = "40664389b34af3ebcf71f27d7dd072c913495bd34096b963ffa9bc1dd022b8d8"
 )

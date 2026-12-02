@@ -17,7 +17,7 @@ patch release, such as v0.3.1, does not. Pin the version you install.
 ## Install
 
 ```sh
-go get github.com/joshgarnett/rustleaks-go@v0.3.0
+go get github.com/joshgarnett/rustleaks-go@v0.3.1
 ```
 
 `go get` without a version gives the newest release, which can be a later
@@ -286,6 +286,20 @@ because the package reads no files. An empty configuration builds an
 engine with no rules, which finds nothing. `WithRules` also works with
 `WithConfig`. `Engine.Rules()` lists the rules that can report findings, in
 report order, with their ID, description, tags and keywords.
+
+A new version of the package can change a built-in rule, such as its regex,
+entropy, keywords or allowlists, without changing its ID. To notice such a
+change when you upgrade, record the SHA-256 of the built-in rules in a test
+and compare it on each run:
+
+```go
+digest, err := rustleaks.BuiltinRulesSHA256()
+```
+
+The digest changes only when the text of a built-in rule changes. When it
+differs, read the Default rule changes of each version since the one you
+recorded in the
+[changelog](https://github.com/joshgarnett/rustleaks/blob/main/CHANGELOG.md).
 
 ## Options and defaults
 
